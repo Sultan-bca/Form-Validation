@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>form validation</title>
+    <link rel="stylesheet" href="../css/from.css">
+</head>
+
+<body>
+    <div class="container">
+        <form onsubmit="return validateForm()">
+            <div class="input-group">
+              <label for="contact-name">Name</label>
+              <input type="text" id="contact-name" placeholder="Enter full name" onkeyup="validateName()">
+              <span id="name-error"></span>
+            </div>
+          
+            <div class="input-group">
+              <label for="contact-phone">Phone</label>
+              <input type="text" id="contact-phone" placeholder="1234567890" onkeyup="validatePhone()">
+              <span id="phone-error"></span>
+            </div>
+          
+            <div class="input-group">
+              <label for="contact-email">Email</label>
+              <input type="text" id="contact-email" placeholder="example@mail.com" onkeyup="validateEmail()">
+              <span id="email-error"></span>
+            </div>
+          
+            <div class="input-group">
+              <label for="contact-message">Message</label>
+              <textarea id="contact-message" placeholder="Write at least 30 characters" onkeyup="validateMessage()"></textarea>
+              <span id="message-error"></span>
+            </div>
+          
+            <button type="submit">Submit</button>
+            <span id="submit-error"></span>
+          </form>
+          
+    </div>
+    <script src="../js/from.js"></script>
+</body>
+
+</html>
